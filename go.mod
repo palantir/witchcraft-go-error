@@ -2,7 +2,7 @@ module github.com/palantir/witchcraft-go-error
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/palantir/witchcraft-go-params v1.51.0
